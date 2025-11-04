@@ -1,0 +1,19 @@
+# LinkedIn Credentials
+LINKEDIN_EMAIL = "your_email@example.com"
+LINKEDIN_PASSWORD = "your_password"
+
+# Job Search Filters
+KEYWORDS = "Python Developer"
+LOCATION = "Remote"
+# Set to True to only apply to "Easy Apply" jobs
+EASY_APPLY_ONLY = True
+
+# Personal Information for Applications
+# Make sure the path to your resume is correct
+RESUME_PATH = "/path/to/your/resume.pdf"
+PHONE_NUMBER = "123-456-7890"
+# Add any other information you frequently need to fill in
+CUSTOM_ANSWERS = {
+    "Your desired salary?": "100,000",
+    "Are you authorized to work in the US?": "Yes"
+}
